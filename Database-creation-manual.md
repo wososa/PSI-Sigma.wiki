@@ -46,7 +46,7 @@ cat *.bed.tmp > PSIsigma1d9r.bed
 rm *.db.tmp
 rm *.bed.tmp
 ```
-* Step 3: `--name PSIsigma1d9r` will make PSI-Sigma believe that `PSIsigma1d9r.db` has been generated.
+### Step 3: `--name PSIsigma1d9r` will make PSI-Sigma believe that `PSIsigma1d9r.db` has been generated.
 ```
 perl ~/PSI-Sigma-1.9r/dummyai.pl --gtf Homo_sapiens.GRCh38.100.sorted.gtf --nread 10 --name PSIsigma1d9r --type 1 --fmode 3
 ```
