@@ -1,7 +1,8 @@
 Database create for advanced users.
 =================
 PSI-Sigma will, by default, read the `--name` + `.db` as database name. This manual guides how to create database *before* running PSI-Sigma. This will save computing time by at least 20 mins. Also, this will allow people to skip novel junctions in `.SJ.out.tab` files.
-* Step 1: collect file names of `.SJ.out.tab` files and save them to groupa.txt and groupb.txt. (Optional: Skip this step if novel junctions in `.SJ.out.tab` are not needed.)
+### Step 1: collect file names of `.SJ.out.tab` files and save them to groupa.txt and groupb.txt.
+* `Note`: Empty groupa.txt and groupb.txt will skip novel junctions in `.SJ.out.tab` (which means that you totally rely on .gtf annotation)
 ```
 total=$(ls *.SJ.out.tab|wc -l)
 counta=$(printf "%.0f" $(($total/2)))
@@ -10,7 +11,8 @@ ls *.SJ.out.tab|sed 's/.SJ.out.tab//'|head -n $counta > groupa.txt
 ls *.SJ.out.tab|sed 's/.SJ.out.tab//'|tail -n $countb > groupb.txt
 ```
 
-* Step 2: generate `.db.tmp` for each Chromosome and combine them. The `&` sign is optional and will allow processing Chromosomes in parallel (will initiate multiple Perl processes). This example is using `--irmode 0`.
+### Step 2: generate `.db.tmp` for each Chromosome and combine them. This example is using `--irmode 0`.
+* `Note`: The `&` sign is optional and will allow processing Chromosomes in parallel (will initiate multiple Perl processes).
 ```
 #PSIsigma-db-v.1.0.pl [sorted gtf] [Chromosome name] [minimal number for novel junction] [short read] [irmode]
 perl ~/PSI-Sigma-1.9r/PSIsigma-db-v.1.0.pl Homo_sapiens.GRCh38.100.sorted.gtf 1 5 1 0 &
