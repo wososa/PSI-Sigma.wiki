@@ -1,6 +1,6 @@
 Database create for advanced users.
 =================
-PSI-Sigma will, by default, read the `--name` + `.db` as database name. This manual guides how to create database *before* running PSI-Sigma. This will save computing time by at least 20 mins. Also, this will allow people to skip novel junctions in `.SJ.out.tab` files.
+By default, PSI-Sigma will read the `--name` + `.db` as database name. This manual guides how to create database *before* running PSI-Sigma. This will save computing time by at least 20 mins. Also, this will allow people to skip novel junctions in `.SJ.out.tab` files.
 ### Step 1: collect file names of `.SJ.out.tab` files and save them to groupa.txt and groupb.txt.
 * `Note`: Empty groupa.txt and groupb.txt will skip novel junctions in `.SJ.out.tab` (which means that you totally rely on .gtf annotation)
 ```
