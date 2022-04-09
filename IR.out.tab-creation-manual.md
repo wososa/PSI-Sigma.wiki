@@ -1,6 +1,6 @@
 IR.out.tab for advanced users.
 =================
-PSI-Sigma reads the `.bam` file and estimate the abundance of an intron based the read counts of 5 sampling points within the intron. It uses `samtools` to count and will take ~1 hour per sample. By default, PSI-Sigma will generate the `IR.out.tab` file sequentially (one by one), so it will take a long time to process. However, it the `IR.out.tab` files with the correct prefix are already generated, PSI-Sigma will skip the step and directly use the `IR.out.tab` file already in the folder. This tutorial is meant to show how to generate `IR.out.tab` file in parallel (8GB RAM per thread).
+PSI-Sigma reads the `.bam` file and estimate the abundance of an intron based the read counts of 5 sampling points within the intron. It uses `samtools` to count and will take ~1 hour per sample. By default, PSI-Sigma will generate the `IR.out.tab` file sequentially (one by one), so it will take a long time to process. However, if the `IR.out.tab` files with correct prefix are already generated, PSI-Sigma will skip the step and directly use the `IR.out.tab` file already in the folder. This tutorial is meant to show how to generate `IR.out.tab` file in parallel (8GB RAM per thread).
 
 ### Step 1: generate `.db` file.
 * [Database-creation-manual](https://github.com/wososa/PSI-Sigma/wiki/Database-creation-manual)
